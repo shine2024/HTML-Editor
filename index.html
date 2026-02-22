@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Html Editor</title>
+    <style>
+      .headh1,
+      .footh6 {
+        size: 20px;
+        color: white;
+        background-color: black;
+        text-align: center;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+          0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      }
+      #body {
+        display: flex;
+        background-color: black;
+        border: 2px solid black;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+          0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      }
+      .para1,
+      .para2 {
+        padding: 10px;
+        box-sizing: border-box;
+        background-color: white;
+        font-size: 30px;
+        width: 50%;
+        border: 3px;
+        height: 90vh;
+        overflow: auto;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+          0 6px 20px 0 rgba(0, 0, 0, 0.19);
+      }
+      .bodyhead {
+        text-align: center;
+      }
+
+      blockquote {
+        height: 90vh;
+        overflow: auto;
+      }
+    </style>
+  </head>
+  <body style="font-family: 'Courier New', Courier, monospace">
+    <div id="header">
+      <h1 class="headh1">HTML LIVE PREVIEW EDITOR</h1>
+    </div>
+    <div id="body">
+      <div class="para1">
+        <div class="bodyhead"><b>Source</b></div>
+        <blockquote
+          contenteditable="true"
+          id="source"
+          style="background-color: black; color: white; font-size: 20px"
+        >
+          <p>Edit this content to add your own quote</p>
+        </blockquote>
+      </div>
+
+      <div class="para2">
+        <div class="bodyhead"><b>Preview</b></div>
+        <div id="preview">
+          <iframe src="" frameborder="0"></iframe>
+        </div>
+      </div>
+    </div>
+    <div id="footer">
+      <h4 class="footh6">© 2026 Tadem Rechal Shiny. All Rights Reserved.</h4>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
